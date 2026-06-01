@@ -1,4 +1,4 @@
-# claude-skills
+# skills
 
 A small pack of [Claude Code](https://claude.com/claude-code) skills. Each skill is a single
 `SKILL.md` (plus optional `references/`) that Claude loads on demand.
@@ -33,8 +33,8 @@ Full rubric: [`make-pr/references/rubric.md`](make-pr/references/rubric.md).
 Clone, then symlink the skills you want into `~/.claude/skills/`:
 
 ```bash
-git clone https://github.com/<you>/claude-skills.git
-cd claude-skills
+git clone https://github.com/<you>/skills.git
+cd skills
 for s in make-pr pr-loop grill-me; do
   ln -sfn "$PWD/$s" "$HOME/.claude/skills/$s"
 done
